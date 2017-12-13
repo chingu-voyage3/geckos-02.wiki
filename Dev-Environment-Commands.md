@@ -1,12 +1,12 @@
-### Start Dev Environment
+### Start Dev Server
     `npm start` starts the development server.
 
-### yarn build
-    Bundles the app into static files for production.
+### Build App
+    `npm build` Bundles the app into static files for production.
 
-### yarn test
-    Starts the test runner.
+### Test Runner
+    `npm test` Starts the test runner.
 
-### yarn eject
-    Removes this tool and copies build dependencies, configuration files
+### Eject App
+    `npm eject` Removes this tool and copies build dependencies, configuration files
     and scripts into the app directory. If you do this, you can’t go back!
