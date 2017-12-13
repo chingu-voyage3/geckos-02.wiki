@@ -1,5 +1,5 @@
-### yarn start
-    Starts the development server.
+### Start Dev Environment
+    `npm start` starts the development server.
 
 ### yarn build
     Bundles the app into static files for production.
